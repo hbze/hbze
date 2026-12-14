@@ -32,11 +32,6 @@ A web app for customers, stall owners, operators and NEA officers.
 
 `Node.js` `Express` `SQL Server` `JWT` `Jest` `Swagger`
 
-### 🛵 [Gruberoo Food Delivery System](https://github.com/hayder-zikry/PRG2-Assignment-Gruberoo)
-A console app that manages restaurants, menus and orders, using queues and stacks to process and track orders.
-
-`C#` `.NET`
-
 ---
 
 ## 🧰 Tech stack
