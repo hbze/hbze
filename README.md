@@ -1,16 +1,15 @@
-## Hi there 👋
+## Hi, I'm Seah Hao Bin 👋
 
-<!--
-**hbze/hbze** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+IT student at **Ngee Ann Polytechnic** (Enterprise Computing), interested in AI and data analytics.
+I'm looking for a 1-year internship starting **March 2027**.
 
-Here are some ideas to get you started:
+### Highlights
+- 🥈 **Litmus**, 2nd place at the Innopoly 2026 AI Hackathon: an AI fact-checker for YouTube Shorts
+- 🏦 **Intelligent Operations Platform**, built for the OCBC Innovation Challenge
+- 🍜 **Hawker Centre project**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tech I use
+C# · JavaScript / Node.js · HTML & CSS · Jest · Python (pandas, learning)
+
+### Contact
+[LinkedIn](https://www.linkedin.com/in/seah-hao-bin-184494361)
